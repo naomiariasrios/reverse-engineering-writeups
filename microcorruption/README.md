@@ -37,10 +37,10 @@ here, since it runs before the program even asks for input.
 ### Analysis
 
 **1. `create_password` writes a fixed string to RAM.**
+![create_password](img/new-orleans-02-create-password.png)
 
-It moves seven byte constants (`mov.b #0x.., N(r15)`) into memory starting at `0x2400`,
-then writes `0x00` at offset 7, which is a null terminator. (The last few of these
-instructions are visible at the top of the `check_password` screenshot below.) Viewing the
+It sets `r15 = 0x2400`, moves seven byte constants (`mov.b #0x.., N(r15)`) into memory
+starting there, then writes `0x00` at offset 7, which is a null terminator. Viewing the
 memory dump at `0x2400` after it runs, before any input, shows the string in plain ASCII:
 
 ![memory at 0x2400](img/new-orleans-03-memory-2400.png)
