@@ -1,5 +1,5 @@
 # <Challenge name>
-**Platform:** (link) · **Arch:** e.g. MSP430 / x86-64 ELF · **Difficulty:** · **Date:**
+**Platform:** (link) · **Category:** e.g. reverse engineering / embedded / web / crypto · **Arch:** if relevant, e.g. MSP430 / x86-64 ELF · **Difficulty:** · **Date:**
 **Skills shown:** e.g. assembly reading, breakpoints, memory inspection, stack overflow
 
 ## Goal
